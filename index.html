@@ -8,125 +8,183 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Misho HQ home">
-        <span class="brand-mark" aria-hidden="true">M</span>
-        <span>Misho HQ</span>
-      </a>
-      <nav aria-label="Main navigation">
-        <a href="#how-it-works">How it works</a>
-        <a href="#capabilities">Capabilities</a>
-      </nav>
-    </header>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Misho HQ home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M8 23V9l8 8 8-8v14"/><path d="M8 9h5l3 3 3-3h5"/></svg>
+          </span>
+          <span>Misho HQ</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#how-it-works">How it works</a>
+          <a href="#capabilities">Capabilities</a>
+          <a class="nav-cta" href="#workflow">View workflow <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
 
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span></span>Misho HQ release sandbox</p>
-          <h1 id="hero-title">Misho HQ is online</h1>
-          <p class="hero-lede">
-            A focused home for ambitious work—where ideas become clear,
-            projects stay moving, and every release feels intentional.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#how-it-works">See how it works <span aria-hidden="true">↘</span></a>
-            <a class="button button-secondary" href="#capabilities">Explore capabilities</a>
+      <main id="main">
+        <section class="hero" id="top" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span>Misho HQ release sandbox</p>
+            <h1 id="hero-title">Misho HQ is online</h1>
+            <p class="hero-lede">
+              A focused home for ambitious work—where ideas become clear,
+              projects stay moving, and every release feels intentional.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#how-it-works">See how it works <span aria-hidden="true">↘</span></a>
+              <a class="button button-secondary" href="#capabilities">Explore capabilities</a>
+            </div>
+            <p class="status"><span aria-hidden="true"></span>Misho HQ systems operational</p>
           </div>
-          <p class="status"><span aria-hidden="true"></span>Misho HQ systems operational</p>
-        </div>
 
-        <div class="hero-visual" aria-hidden="true">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="visual-card visual-card-main">
-            <p>Release overview</p>
-            <strong>Everything in motion.</strong>
-            <div class="progress"><span></span></div>
-            <div class="metric-row">
-              <span><b>12</b> Active</span>
-              <span><b>08</b> Shipped</span>
-              <span><b>04</b> Next</span>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="visual-glow"></div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="visual-card visual-card-main">
+              <div class="card-topline">
+                <p>Release overview</p>
+                <span>Live</span>
+              </div>
+              <strong>Everything<br>in motion.</strong>
+              <div class="progress"><span></span></div>
+              <div class="metric-row">
+                <span><b>12</b> Active</span>
+                <span><b>08</b> Shipped</span>
+                <span><b>04</b> Next</span>
+              </div>
+            </div>
+            <div class="visual-card visual-card-note">
+              <span class="note-icon">✓</span>
+              <span><b>Ready to ship</b><small>Release checks complete</small></span>
+            </div>
+            <div class="signal signal-one"></div>
+            <div class="signal signal-two"></div>
+          </div>
+        </section>
+
+        <section class="section" id="how-it-works" aria-labelledby="how-title">
+          <div class="section-heading">
+            <p class="kicker">How it works</p>
+            <h2 id="how-title">From first thought to finished work.</h2>
+            <p>A simple rhythm that keeps the important things visible and the next move obvious.</p>
+          </div>
+          <ol class="steps">
+            <li>
+              <span class="step-number">01</span>
+              <div class="step-copy">
+                <h3>Bring the signal</h3>
+                <p>Start with the idea, challenge, or goal. We find the useful thread and give it shape.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">02</span>
+              <div class="step-copy">
+                <h3>Make it clear</h3>
+                <p>Turn complexity into a focused plan with sharp priorities and visible progress.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">03</span>
+              <div class="step-copy">
+                <h3>Move it forward</h3>
+                <p>Build, refine, and release with confidence—then carry the momentum into what’s next.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="section capabilities" id="capabilities" aria-labelledby="capabilities-title">
+          <div class="section-heading">
+            <p class="kicker">Capabilities</p>
+            <h2 id="capabilities-title">Built for momentum.</h2>
+            <p>One clear space for the thinking, making, and decisions that turn good work into great releases.</p>
+          </div>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg>
+              </div>
+              <p class="card-label">01 / Direction</p>
+              <h3>Strategy with a pulse</h3>
+              <p>Find the sharpest path forward with research, framing, and decisions your team can act on.</p>
+              <span class="card-detail">Clarity before complexity <b aria-hidden="true">↗</b></span>
+            </article>
+            <article class="capability-card">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M17.5 14v7M14 17.5h7"/></svg>
+              </div>
+              <p class="card-label">02 / Systems</p>
+              <h3>Structure that scales</h3>
+              <p>Create repeatable ways of working that keep teams aligned without slowing anyone down.</p>
+              <span class="card-detail">Less friction, more flow <b aria-hidden="true">↗</b></span>
+            </article>
+            <article class="capability-card">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 20 20 4M9 4h11v11"/><path d="M4 8v12h12"/></svg>
+              </div>
+              <p class="card-label">03 / Delivery</p>
+              <h3>Polish that ships</h3>
+              <p>Carry the details across the finish line with thoughtful craft and a bias toward real outcomes.</p>
+              <span class="card-detail">Made to move <b aria-hidden="true">↗</b></span>
+            </article>
+          </div>
+        </section>
+
+        <section class="section workflow" id="workflow" aria-labelledby="workflow-title">
+          <div class="workflow-copy">
+            <p class="kicker">One connected workflow</p>
+            <h2 id="workflow-title">Clarity at every handoff.</h2>
+            <p>Move from the first useful signal to a confident release without losing the thinking in between.</p>
+            <a class="text-link" href="#top">Return to the overview <span aria-hidden="true">↑</span></a>
+          </div>
+          <div class="workflow-board" aria-label="Visual workflow from signal to shipped">
+            <div class="board-header">
+              <span>Release 01</span>
+              <span class="board-live"><i></i> In progress</span>
+            </div>
+            <div class="flow-row">
+              <span class="flow-dot"></span>
+              <div><small>01 / Signal</small><b>Opportunity framed</b></div>
+              <span class="flow-state">Complete</span>
+            </div>
+            <div class="flow-row">
+              <span class="flow-dot"></span>
+              <div><small>02 / Shape</small><b>Direction aligned</b></div>
+              <span class="flow-state">Complete</span>
+            </div>
+            <div class="flow-row is-active">
+              <span class="flow-dot"></span>
+              <div><small>03 / Build</small><b>Details in motion</b></div>
+              <span class="flow-state">Active</span>
+            </div>
+            <div class="flow-row">
+              <span class="flow-dot"></span>
+              <div><small>04 / Ship</small><b>Ready for release</b></div>
+              <span class="flow-state">Next</span>
             </div>
           </div>
-          <div class="visual-card visual-card-note">
-            <span class="note-icon">✓</span>
-            <span><b>Ready to ship</b><small>Release checks complete</small></span>
-          </div>
-          <div class="spark spark-one"></div>
-          <div class="spark spark-two"></div>
-        </div>
-      </section>
+        </section>
+      </main>
 
-      <section class="section" id="how-it-works" aria-labelledby="how-title">
-        <div class="section-heading">
-          <p class="kicker">How it works</p>
-          <h2 id="how-title">From first thought to finished work.</h2>
-          <p>A simple rhythm that keeps the important things visible and the next move obvious.</p>
+      <footer>
+        <div class="footer-main">
+          <a class="brand footer-brand" href="#top">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M8 23V9l8 8 8-8v14"/><path d="M8 9h5l3 3 3-3h5"/></svg>
+            </span>
+            <span>Misho HQ</span>
+          </a>
+          <p>Clear ideas. Useful systems. Better work.</p>
         </div>
-        <ol class="steps">
-          <li>
-            <span class="step-number">01</span>
-            <div>
-              <h3>Bring the signal</h3>
-              <p>Start with the idea, challenge, or goal. We find the useful thread and give it shape.</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-number">02</span>
-            <div>
-              <h3>Make it clear</h3>
-              <p>Turn complexity into a focused plan with sharp priorities and visible progress.</p>
-            </div>
-          </li>
-          <li>
-            <span class="step-number">03</span>
-            <div>
-              <h3>Move it forward</h3>
-              <p>Build, refine, and release with confidence—then carry the momentum into what’s next.</p>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <section class="section capabilities" id="capabilities" aria-labelledby="capabilities-title">
-        <div class="section-heading">
-          <p class="kicker">Capabilities</p>
-          <h2 id="capabilities-title">Built for momentum.</h2>
-          <p>One clear space for the thinking, making, and decisions that turn good work into great releases.</p>
+        <div class="footer-meta">
+          <p class="footer-note">Built with focus <span aria-hidden="true">·</span> No noise attached</p>
+          <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
         </div>
-        <div class="capability-grid">
-          <article class="capability-card card-strategy">
-            <div class="card-icon" aria-hidden="true">✦</div>
-            <p class="card-label">01 / Direction</p>
-            <h3>Strategy with a pulse</h3>
-            <p>Find the sharpest path forward with research, framing, and decisions your team can act on.</p>
-            <span class="card-detail">Clarity before complexity</span>
-          </article>
-          <article class="capability-card card-systems">
-            <div class="card-icon" aria-hidden="true">⌘</div>
-            <p class="card-label">02 / Systems</p>
-            <h3>Structure that scales</h3>
-            <p>Create repeatable ways of working that keep teams aligned without slowing anyone down.</p>
-            <span class="card-detail">Less friction, more flow</span>
-          </article>
-          <article class="capability-card card-delivery">
-            <div class="card-icon" aria-hidden="true">↗</div>
-            <p class="card-label">03 / Delivery</p>
-            <h3>Polish that ships</h3>
-            <p>Carry the details across the finish line with thoughtful craft and a bias toward real outcomes.</p>
-            <span class="card-detail">Made to move</span>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <a class="brand footer-brand" href="#top">
-        <span class="brand-mark" aria-hidden="true">M</span>
-        <span>Misho HQ</span>
-      </a>
-      <p>Clear ideas. Useful systems. Better work.</p>
-      <p class="footer-note">Built with focus <span aria-hidden="true">·</span> No noise attached</p>
-    </footer>
+      </footer>
+    </div>
   </body>
 </html>
